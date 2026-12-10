@@ -1,17 +1,17 @@
 {
-  "version": "0.2.1",
+  "version": "0.3.0",
   "description": "Pi coding agent with a set of extensions built in, as one executable",
   "homepage": "https://github.com/voidwarriorchan/pike",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/voidwarriorchan/pike/releases/download/v0.2.1/pike-win32-x64.tar.gz",
-      "hash": "f8898598bed9d84854e118ce477d74dfd19c6406bcaf5eb8047cde94f2805fda",
+      "url": "https://github.com/voidwarriorchan/pike/releases/download/v0.3.0/pike-win32-x64.tar.gz",
+      "hash": "2d3a01499722c47bc99717036cfb05014fd9d3342d6c23424abbfc1cb81042c4",
       "extract_dir": "pike"
     },
     "arm64": {
-      "url": "https://github.com/voidwarriorchan/pike/releases/download/v0.2.1/pike-win32-arm64.tar.gz",
-      "hash": "27fbd5fb5e81318dc1234539eebbc0171ec7af750ede9be8347c24fc14f88fd9",
+      "url": "https://github.com/voidwarriorchan/pike/releases/download/v0.3.0/pike-win32-arm64.tar.gz",
+      "hash": "71f9a70a104a74c7161e1143524a3977c94bca762db836afac0e2ca4a09c02af",
       "extract_dir": "pike"
     }
   },
